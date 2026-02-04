@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let chuoiHocVien = "Quý, Nam, Lan, Hùng, Nam";
+
+        let students = chuoiHocVien.split(", ");
+
+        students.reverse();
+        console.log(students);
+
+        if (students.includes("Lan")) {
+            console.log("Tên Lan tồn tại trong mảng");
+        } else {
+            console.log("Tên Lan không tồn tại trong mảng");
+        }
+
+        let viTriNam = students.indexOf("Nam");
+        console.log(viTriNam);
+
+        let prices = [100, 200, 300, 400];
+
+        for (let gia of prices) {
+            console.log(gia);
+        }
+
+        for (let chiSo in prices) {
+            console.log(chiSo);
+        }
+
+        let tong = 0;
+        for (let i = 0; i < prices.length; i = i + 1) {
+            if (i % 2 === 0) {
+                tong = tong + prices[i];
+            }
+        }
+        console.log(tong);
+    </script>
+</body>
+
+</html>
